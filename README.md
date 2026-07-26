@@ -18,6 +18,6 @@ Aperture related Things:<br/>
 [Bot docs](https://aperturebot.science/docs/)<br/>
 
 [![Discord](https://lanyard-profile-readme.vercel.app/api/142721776458137600)](https://discord.com/users/142721776458137600)
-[![Github stats](https://github-readme-stats.vercel.app/api?username=Hackerjef&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+[![Github stats](https://github-stats-extended.vercel.app/api?username=Hackerjef&theme=dark)](https://github.com/stats-organization/github-stats-extended)
 
 Yes I do alot of bot stuff but I'm not that smart with english 👀
