@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Hey! I do stuff on discord, yeah that's pmuch it other then I'm a verified bot dev for Aperture. Been an admin for multable communities over the past 7+ years on steam, Minecraft & discord. 
+Hey! I do stuff on discord, yeah that's pmuch it, Been an Admin/Community manager for multiple communities over the past 7+ years on Steam, Minecraft & Discord. 
 
 My related links:<br/>
 [Twitter](https://twitter.com/hackerjef/)<br/>
@@ -20,4 +20,4 @@ Aperture related Things:<br/>
 [![Discord](https://lanyard-profile-readme.vercel.app/api/142721776458137600)](https://discord.com/users/142721776458137600)
 [![Github stats](https://github-stats-extended.vercel.app/api?username=Hackerjef&theme=dark)](https://github.com/stats-organization/github-stats-extended)
 
-Yes I do alot of bot stuff but I'm not that smart with english 👀
+👀
