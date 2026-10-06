@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Hey! I do stuff on discord, yeah that's pmuch it, Been an Admin/Community manager for multiple communities over the past 7+ years on Steam, Minecraft & Discord. 
+Hey! I do stuff on discord, yeah that's pmuch it, Been an Admin/Community manager for multiple communities over the past 13+ years on Steam, Minecraft & Discord. 
 
 My related links:<br/>
 [Twitter](https://twitter.com/hackerjef/)<br/>
