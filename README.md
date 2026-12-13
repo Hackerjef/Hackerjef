@@ -1,9 +1,10 @@
 ### Hi there 👋
 
-Hey! I do stuff on discord, yeah that's pmuch it, Been an Admin/Community manager for multiple communities over the past 13+ years on Steam, Minecraft & Discord. 
+Hey! I do stuff.
+~~I've worked as a CM, Dev, Server Owner, Server admin for multiple years (15+ 💀) for Source, Minecraft, Discord, and other game servers/communities alike~~
 
 My related links:<br/>
-[Twitter](https://twitter.com/hackerjef/)<br/>
+[Twitter](https://twitter.com/nadie63_/)<br/>
 [Discord](https://discord.com/users/142721776458137600)  ~~**Nadie#0063**~~ `nadie`<br/>
 [Steam](https://steamcommunity.com/profiles/76561198081061317/)<br/>
 [Twitch](https://twitch.tv/nadie63/)<br/>
